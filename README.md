@@ -17,6 +17,14 @@
 **[⬇ Download Project ZIP](https://github.com/RTR999/IGNITION_SCADA_Pump/archive/refs/heads/main.zip)**
 · **[Browse repository files](https://github.com/RTR999/IGNITION_SCADA_Pump)**
 
+<br/>
+
+### What you will see at runtime — the TankView screen
+
+![Runtime simulation preview — the TankView HMI screen in Ignition: tank level and temperature gauges, PUMP / FAN status boxes, fan ON/OFF setpoint fields, simulation speed control and the live alarm bar](https://z-cdn-media.chatglm.cn/files/4a79210c-aadd-4f6d-941e-91c147860686.png?auth_key=1898218549-fb2c5e38d0584460b6612446f2c79267-0-6d79169655b7c7c73dde6d1893658ca4)
+
+*The **TankView** screen (page `/tank`) as shown in the Ignition Designer: three live gauges — **Tank Level (%)**, **Pump Temperature (°C)** and **Tank Fluid Temperature (°C)** — the blue **PUMP** and gray **FAN** status boxes, the pump start/stop toggle, the **Fan ON above (°C)** / **Fan OFF below (°C)** setpoint fields, the **Simulation speed (×)** control, live tag values in the Tag Browser, and the **alarm bar** ("1 ACTIVE") at the bottom.*
+
 </div>
 
 ---
@@ -169,6 +177,8 @@ The Perspective view `TankView` (available at page **`/tank`**) contains:
 > `PumpStatus`, `FanOnSetpoint`, `FanOffSetpoint` and `PumpRuntimeSec` respectively
 > (right-click the property → *Create Binding* → *Tag*, and for input components select
 > write-back on change).
+
+A full screenshot of this screen as it appears in the Ignition Designer is shown at the top of this page.
 
 ## 6. Import & Installation in Ignition (Step by Step)
 

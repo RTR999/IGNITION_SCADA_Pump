@@ -1,0 +1,99 @@
+[
+  {
+    "name": "TankSCADA",
+    "tagType": "Folder",
+    "children": [
+      {
+        "name": "PumpStatus",
+        "tagType": "BOOLEAN",
+        "valueSource": "memory",
+        "value": true,
+        "documentation": "Pump running feedback. The simulation latches it to False when the tank reaches 100%."
+      },
+      {
+        "name": "PumpTemp",
+        "tagType": "FLOAT",
+        "valueSource": "memory",
+        "value": 25.0,
+        "documentation": "Pump body temperature (deg C). Heated by the motor while running; cooled by ambient loss and the fan.",
+        "engUnit": "\u00b0C",
+        "historyEnabled": true
+      },
+      {
+        "name": "TankTemp",
+        "tagType": "FLOAT",
+        "valueSource": "memory",
+        "value": 25.0,
+        "documentation": "Tank fluid temperature (deg C). Receives heat from the pump; cooled by ambient loss and the fan.",
+        "engUnit": "\u00b0C",
+        "historyEnabled": true
+      },
+      {
+        "name": "TankLevel",
+        "tagType": "FLOAT",
+        "valueSource": "memory",
+        "value": 0.0,
+        "documentation": "Tank level (%). Net fill 0.75 %/s while pumping; latched at 100% once full.",
+        "engUnit": "%",
+        "historyEnabled": true
+      },
+      {
+        "name": "FanStatus",
+        "tagType": "BOOLEAN",
+        "valueSource": "memory",
+        "value": false,
+        "documentation": "Cooling fan running feedback (hysteresis control).",
+        "historyEnabled": true
+      },
+      {
+        "name": "FanOnSetpoint",
+        "tagType": "FLOAT",
+        "valueSource": "memory",
+        "value": 60.0,
+        "documentation": "Fan ON threshold (deg C). Set below the reachable pump temperature (~70 deg C at 25 deg C ambient)."
+      },
+      {
+        "name": "FanOffSetpoint",
+        "tagType": "FLOAT",
+        "valueSource": "memory",
+        "value": 30.0,
+        "documentation": "Fan OFF threshold (deg C). Fan stops when both temperatures cool to max(this, ambient) + 0.2."
+      },
+      {
+        "name": "AmbientTemp",
+        "tagType": "FLOAT",
+        "valueSource": "memory",
+        "value": 25.0,
+        "documentation": "Ambient temperature (deg C) used by the heat-loss terms."
+      },
+      {
+        "name": "SimSpeedFactor",
+        "tagType": "FLOAT",
+        "valueSource": "memory",
+        "value": 1.0,
+        "documentation": "Simulation speed multiplier. Each tick advances the model by this many seconds. Set to 10 for fast tests."
+      },
+      {
+        "name": "PumpRuntimeSec",
+        "tagType": "FLOAT",
+        "valueSource": "memory",
+        "value": 0.0,
+        "documentation": "Cumulative pump runtime (simulated seconds)."
+      },
+      {
+        "name": "FanRuntimeSec",
+        "tagType": "FLOAT",
+        "valueSource": "memory",
+        "value": 0.0,
+        "documentation": "Cumulative fan runtime (simulated seconds)."
+      },
+      {
+        "name": "Clock",
+        "tagType": "DateTime",
+        "valueSource": "expression",
+        "expression": "now(1000)",
+        "documentation": "One-second heartbeat that drives the simulation. Read-only: never write to this tag. After importing, attach the valueChanged script from tags/create_tags.py or docs/simulation_script.py."
+      }
+    ]
+  }
+]

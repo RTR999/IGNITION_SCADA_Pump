@@ -1,0 +1,168 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1160" height="660" viewBox="0 0 1160 660" font-family="'Segoe UI', Helvetica, Arial, sans-serif">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#2C3E50"/>
+    </marker>
+    <marker id="arrowBlue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#168BFF"/>
+    </marker>
+    <marker id="arrowRed" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#E74C3C"/>
+    </marker>
+    <marker id="arrowGreen" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#27AE60"/>
+    </marker>
+  </defs>
+
+  <rect x="0" y="0" width="1160" height="660" fill="#F4F6F8"/>
+  <text x="580" y="34" text-anchor="middle" font-size="22" font-weight="700" fill="#2C3E50">TankSCADA — Process &amp; Control Architecture</text>
+  <text x="580" y="56" text-anchor="middle" font-size="12.5" fill="#7F8C8D">Ignition Perspective HMI · Tag provider · One-second simulation engine (Author: Mohamed Saad)</text>
+
+  <!-- ============ LEFT PANEL: PERSPECTIVE UI ============ -->
+  <rect x="30" y="80" width="300" height="440" rx="10" fill="#FFFFFF" stroke="#B0BEC5"/>
+  <rect x="30" y="80" width="300" height="36" rx="10" fill="#2C3E50"/>
+  <rect x="30" y="106" width="300" height="10" fill="#2C3E50"/>
+  <text x="180" y="103" text-anchor="middle" font-size="14" font-weight="700" fill="#FFFFFF">Ignition Perspective — TankView</text>
+  <text x="180" y="132" text-anchor="middle" font-size="11.5" fill="#7F8C8D">page: /tank</text>
+
+  <rect x="50" y="150" width="88" height="56" rx="6" fill="#EFF6FF" stroke="#168BFF"/>
+  <path d="M 94 156 a 22 22 0 1 1 -0.01 0" fill="none" stroke="#168BFF" stroke-width="3" stroke-dasharray="86 53" transform="rotate(120 94 184)"/>
+  <text x="94" y="190" text-anchor="middle" font-size="9" fill="#2C3E50">%</text>
+  <text x="152" y="172" font-size="12" fill="#2C3E50">Tank Level gauge</text>
+  <text x="152" y="188" font-size="11" fill="#7F8C8D">→ [default]TankSCADA/TankLevel</text>
+
+  <rect x="50" y="216" width="88" height="56" rx="6" fill="#FFF8E1" stroke="#F2C94C"/>
+  <circle cx="94" cy="244" r="20" fill="none" stroke="#E67E22" stroke-width="3" stroke-dasharray="88 38"/>
+  <text x="152" y="238" font-size="12" fill="#2C3E50">Pump Temperature gauge</text>
+  <text x="152" y="254" font-size="11" fill="#7F8C8D">→ PumpTemp (°C)</text>
+
+  <rect x="50" y="282" width="88" height="56" rx="6" fill="#FFF8E1" stroke="#F2C94C"/>
+  <circle cx="94" cy="310" r="20" fill="none" stroke="#E67E22" stroke-width="3" stroke-dasharray="75 51"/>
+  <text x="152" y="304" font-size="12" fill="#2C3E50">Tank Fluid Temp gauge</text>
+  <text x="152" y="320" font-size="11" fill="#7F8C8D">→ TankTemp (°C)</text>
+
+  <rect x="50" y="352" width="88" height="30" rx="5" fill="#168BFF"/>
+  <text x="94" y="372" text-anchor="middle" font-size="11" font-weight="700" fill="#FFFFFF">PUMP</text>
+  <rect x="148" y="352" width="88" height="30" rx="5" fill="#9BA7A9"/>
+  <text x="192" y="372" text-anchor="middle" font-size="11" font-weight="700" fill="#FFFFFF">FAN</text>
+  <text x="192" y="398" text-anchor="middle" font-size="11" fill="#7F8C8D">status boxes (color bindings)</text>
+
+  <rect x="50" y="412" width="186" height="26" rx="5" fill="#F4F6F8" stroke="#B0BEC5"/>
+  <text x="60" y="429" font-size="11.5" fill="#2C3E50">Fan ON / OFF setpoint fields</text>
+  <rect x="50" y="444" width="186" height="26" rx="5" fill="#F4F6F8" stroke="#B0BEC5"/>
+  <text x="60" y="461" font-size="11.5" fill="#2C3E50">Simulation speed field (×)</text>
+  <rect x="50" y="476" width="186" height="30" rx="5" fill="#FDEDEC" stroke="#E74C3C"/>
+  <text x="143" y="495" text-anchor="middle" font-size="11.5" fill="#E74C3C">Alarm Status Table</text>
+
+  <!-- ============ MIDDLE PANEL: PROCESS ============ -->
+  <text x="565" y="102" text-anchor="middle" font-size="14" font-weight="700" fill="#2C3E50">Simulated Process</text>
+
+  <!-- Tank -->
+  <rect x="525" y="130" width="130" height="180" rx="8" fill="#FFFFFF" stroke="#2C3E50" stroke-width="2.5"/>
+  <rect x="527" y="196" width="126" height="112" rx="6" fill="#168BFF" opacity="0.75"/>
+  <text x="590" y="262" text-anchor="middle" font-size="13" font-weight="700" fill="#FFFFFF">TankLevel</text>
+  <text x="590" y="122" text-anchor="middle" font-size="11.5" fill="#7F8C8D">tank (0 – 100 %)</text>
+
+  <!-- Inlet pipe -->
+  <path d="M 455 340 L 455 110 L 525 110" fill="none" stroke="#2C3E50" stroke-width="4"/>
+  <line x1="470" y1="115" x2="522" y2="115" stroke="#168BFF" stroke-width="3" marker-end="url(#arrowBlue)"/>
+
+  <!-- Pump -->
+  <circle cx="455" cy="372" r="32" fill="#27AE60" stroke="#1E8449" stroke-width="2"/>
+  <circle cx="455" cy="372" r="14" fill="#FFFFFF" opacity="0.85"/>
+  <text x="455" y="424" text-anchor="middle" font-size="12" font-weight="700" fill="#1E8449">PUMP</text>
+  <text x="455" y="440" text-anchor="middle" font-size="10.5" fill="#7F8C8D">PumpTemp °C · PumpStatus</text>
+  <text x="380" y="106" text-anchor="middle" font-size="10.5" fill="#168BFF">fill 1.10 %/s</text>
+
+  <!-- Demand out -->
+  <line x1="655" y1="230" x2="700" y2="230" stroke="#7F8C8D" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <text x="700" y="222" text-anchor="middle" font-size="10.5" fill="#7F8C8D">demand</text>
+  <text x="700" y="246" text-anchor="middle" font-size="10.5" fill="#7F8C8D">0.35 %/s</text>
+
+  <!-- Fan -->
+  <circle cx="735" cy="330" r="30" fill="#FFFFFF" stroke="#E74C3C" stroke-width="2.5"/>
+  <g fill="#E74C3C">
+    <path d="M 735 330 C 743 316 757 313 759 322 C 761 331 749 335 735 330 z"/>
+    <path d="M 735 330 C 743 316 757 313 759 322 C 761 331 749 335 735 330 z" transform="rotate(90 735 330)"/>
+    <path d="M 735 330 C 743 316 757 313 759 322 C 761 331 749 335 735 330 z" transform="rotate(180 735 330)"/>
+    <path d="M 735 330 C 743 316 757 313 759 322 C 761 331 749 335 735 330 z" transform="rotate(270 735 330)"/>
+  </g>
+  <circle cx="735" cy="330" r="5" fill="#E74C3C"/>
+  <text x="735" y="382" text-anchor="middle" font-size="12" font-weight="700" fill="#E74C3C">FAN</text>
+  <text x="735" y="398" text-anchor="middle" font-size="10.5" fill="#7F8C8D">FanStatus · hysteresis</text>
+
+  <!-- cooling arrows -->
+  <line x1="712" y1="316" x2="668" y2="290" stroke="#E74C3C" stroke-width="2.5" stroke-dasharray="6 4" marker-end="url(#arrowRed)"/>
+  <line x1="712" y1="336" x2="668" y2="316" stroke="#E74C3C" stroke-width="2.5" stroke-dasharray="6 4" marker-end="url(#arrowRed)"/>
+  <text x="700" y="278" text-anchor="middle" font-size="10.5" fill="#E74C3C">fan cooling</text>
+
+  <!-- heat transfer pump->tank fluid -->
+  <line x1="474" y1="356" x2="522" y2="322" stroke="#E67E22" stroke-width="2.5" marker-end="url(#arrowRed)"/>
+  <text x="445" y="330" text-anchor="end" font-size="10" fill="#E67E22">heat transfer</text>
+
+  <!-- ambient -->
+  <text x="600" y="333" text-anchor="middle" font-size="10.5" fill="#7F8C8D">ambient heat loss → 25 °C</text>
+
+  <!-- ============ RIGHT PANEL: TAG PROVIDER ============ -->
+  <rect x="830" y="80" width="300" height="440" rx="10" fill="#FFFFFF" stroke="#B0BEC5"/>
+  <rect x="830" y="80" width="300" height="36" rx="10" fill="#168BFF"/>
+  <rect x="830" y="106" width="300" height="10" fill="#168BFF"/>
+  <text x="980" y="103" text-anchor="middle" font-size="14" font-weight="700" fill="#FFFFFF">Tag Provider — [default]</text>
+  <text x="980" y="132" text-anchor="middle" font-size="11.5" fill="#7F8C8D">folder: TankSCADA/</text>
+
+  <g font-size="12" fill="#2C3E50">
+    <rect x="850" y="150" width="260" height="24" rx="4" fill="#F4F6F8"/>
+    <text x="862" y="166">PumpStatus · BOOL · memory</text>
+    <rect x="850" y="178" width="260" height="24" rx="4" fill="#F4F6F8"/>
+    <text x="862" y="194">PumpTemp · FLOAT · memory (history)</text>
+    <rect x="850" y="206" width="260" height="24" rx="4" fill="#F4F6F8"/>
+    <text x="862" y="222">TankTemp · FLOAT · memory (history)</text>
+    <rect x="850" y="234" width="260" height="24" rx="4" fill="#F4F6F8"/>
+    <text x="862" y="250">TankLevel · FLOAT · memory (history)</text>
+    <rect x="850" y="262" width="260" height="24" rx="4" fill="#F4F6F8"/>
+    <text x="862" y="278">FanStatus · BOOL · memory (history)</text>
+    <rect x="850" y="290" width="260" height="24" rx="4" fill="#F4F6F8"/>
+    <text x="862" y="306">FanOnSetpoint / FanOffSetpoint · FLOAT</text>
+    <rect x="850" y="318" width="260" height="24" rx="4" fill="#F4F6F8"/>
+    <text x="862" y="334">AmbientTemp · FLOAT · memory</text>
+    <rect x="850" y="346" width="260" height="24" rx="4" fill="#F4F6F8"/>
+    <text x="862" y="362">SimSpeedFactor · FLOAT · memory</text>
+    <rect x="850" y="374" width="260" height="24" rx="4" fill="#F4F6F8"/>
+    <text x="862" y="390">Pump &amp; Fan runtime counters (FLOAT)</text>
+    <rect x="850" y="406" width="260" height="30" rx="4" fill="#FFF9E6" stroke="#F2C94C"/>
+    <text x="862" y="425" font-weight="700">Clock · DateTime · now(1000)</text>
+  </g>
+  <text x="980" y="458" text-anchor="middle" font-size="11" fill="#7F8C8D">12 tags — import tags/TankSCADA_Tags.json</text>
+  <text x="980" y="476" text-anchor="middle" font-size="11" fill="#7F8C8D">or create them manually in the Tag Browser</text>
+  <text x="980" y="502" text-anchor="middle" font-size="10.5" fill="#7F8C8D">Historian enabled on process tags →</text>
+  <text x="980" y="518" text-anchor="middle" font-size="10.5" fill="#7F8C8D">live trend charts (PowerChart)</text>
+
+  <!-- ============ BOTTOM: SIMULATION ENGINE ============ -->
+  <rect x="330" y="540" width="500" height="100" rx="10" fill="#FFFFFF" stroke="#168BFF" stroke-width="2"/>
+  <text x="580" y="566" text-anchor="middle" font-size="13.5" font-weight="700" fill="#2C3E50">Simulation Engine — Clock tag · valueChanged script (every 1 s)</text>
+  <rect x="350" y="580" width="140" height="44" rx="6" fill="#EFF6FF" stroke="#168BFF"/>
+  <text x="420" y="598" text-anchor="middle" font-size="11.5" font-weight="700" fill="#168BFF">1 · readBlocking</text>
+  <text x="420" y="614" text-anchor="middle" font-size="10.5" fill="#7F8C8D">reads 11 tags</text>
+  <rect x="510" y="580" width="140" height="44" rx="6" fill="#EFF6FF" stroke="#168BFF"/>
+  <text x="580" y="598" text-anchor="middle" font-size="11.5" font-weight="700" fill="#168BFF">2 · compute</text>
+  <text x="580" y="614" text-anchor="middle" font-size="10.5" fill="#7F8C8D">level · thermal · hysteresis</text>
+  <rect x="670" y="580" width="140" height="44" rx="6" fill="#EFF6FF" stroke="#168BFF"/>
+  <text x="740" y="598" text-anchor="middle" font-size="11.5" font-weight="700" fill="#168BFF">3 · writeBlocking</text>
+  <text x="740" y="614" text-anchor="middle" font-size="10.5" fill="#7F8C8D">writes 7 process tags</text>
+  <line x1="490" y1="602" x2="510" y2="602" stroke="#168BFF" stroke-width="2.5" marker-end="url(#arrowBlue)"/>
+  <line x1="650" y1="602" x2="670" y2="602" stroke="#168BFF" stroke-width="2.5" marker-end="url(#arrowBlue)"/>
+
+  <!-- trigger + io arrows: tag provider -> engine -->
+  <path d="M 980 520 L 980 590 L 830 590" fill="none" stroke="#168BFF" stroke-width="2.5" marker-end="url(#arrowBlue)"/>
+  <text x="905" y="582" text-anchor="middle" font-size="10.5" fill="#168BFF">1 s trigger</text>
+  <path d="M 1020 520 L 1020 612 L 830 612" fill="none" stroke="#2C3E50" stroke-width="2" marker-end="url(#arrow)"/>
+  <text x="925" y="606" text-anchor="middle" font-size="10.5" fill="#7F8C8D">read / write tags</text>
+
+  <!-- bindings arrows -->
+  <path d="M 820 458 L 340 458" fill="none" stroke="#168BFF" stroke-width="2" stroke-dasharray="7 5" marker-end="url(#arrowBlue)"/>
+  <text x="580" y="450" text-anchor="middle" font-size="11" fill="#168BFF">live tag bindings → gauges · status boxes</text>
+  <path d="M 340 492 L 820 492" fill="none" stroke="#27AE60" stroke-width="2" stroke-dasharray="7 5" marker-end="url(#arrowGreen)"/>
+  <text x="580" y="484" text-anchor="middle" font-size="11" fill="#27AE60">operator entries → setpoints · speed</text>
+
+  <text x="580" y="652" text-anchor="middle" font-size="10.5" fill="#7F8C8D">Educational simulation — not a safety-rated control system. © 2026 Mohamed Saad.</text>
+</svg>

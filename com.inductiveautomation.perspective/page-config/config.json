@@ -1,0 +1,11 @@
+{
+  "pages": {
+    "/tank": {
+      "title": "Tank SCADA",
+      "viewPath": "TankView"
+    }
+  },
+  "sharedDocks": {
+    "cornerPriority": "top-bottom"
+  }
+}

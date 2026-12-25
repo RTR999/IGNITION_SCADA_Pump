@@ -1,0 +1,16 @@
+{
+  "scope": "G",
+  "version": 1,
+  "restricted": false,
+  "overridable": true,
+  "files": [
+    "view.json"
+  ],
+  "attributes": {
+    "lastModificationSignature": "04c9e13c5e98b27180ead1f250aa9708b66770253f81975ac3ea1f2dd7e2210e",
+    "lastModification": {
+      "actor": "mohamed saad",
+      "timestamp": "2026-12-25T12:34:41Z"
+    }
+  }
+}

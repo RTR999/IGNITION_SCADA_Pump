@@ -1,0 +1,17 @@
+{
+  "scope": "G",
+  "version": 1,
+  "restricted": false,
+  "overridable": true,
+  "files": [
+    "onShutdown.py"
+  ],
+  "attributes": {
+    "lastModificationSignature": "3b88807dacb677da354d947f648f2608d40a384c142c633710c64a596f7f0bc9",
+    "lastModification": {
+      "actor": "mohamed saad",
+      "timestamp": "2026-12-20T04:32:14Z"
+    },
+    "enabled": true
+  }
+}

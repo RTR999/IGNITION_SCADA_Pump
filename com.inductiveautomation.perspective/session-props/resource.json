@@ -1,0 +1,16 @@
+{
+  "scope": "G",
+  "version": 1,
+  "restricted": false,
+  "overridable": true,
+  "files": [
+    "props.json"
+  ],
+  "attributes": {
+    "lastModificationSignature": "323fa498820082c30baa37a90f5f7672852cfb49478e15f3560534e64675828c",
+    "lastModification": {
+      "actor": "mohamed saad",
+      "timestamp": "2026-12-20T02:52:03Z"
+    }
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "title": "TankSCADA_Project_Professional",
+  "description": "Realistic tank/pump/fan thermal process simulation (Perspective views). Import the companion tag export separately.",
+  "enabled": true,
+  "inheritable": false,
+  "parent": ""
+}
